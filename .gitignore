@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+qa_preview/
+_lo_profile/
+~$*.pptx
+.DS_Store
